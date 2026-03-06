@@ -1,3 +1,11 @@
+<<<<<<< HEAD
+=======
+
+
+
+
+
+>>>>>>> friend/master
 export default function Hero(){
 
 return(
